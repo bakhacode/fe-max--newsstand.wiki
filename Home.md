@@ -11,7 +11,6 @@
 
 - 통합 개발 환경(IDE): Visual Studio Code
 - 코드 버전 관리: Git, GitHub
-- 협업 도구: Slack, Notion
 
 <br>
 
